@@ -1,19 +1,4 @@
 {
-  "run_date": "2026-12-10 00:41 IST",
-  "results": [
-    {
-      "ticker": "TITAN.NS",
-      "date": "2026-12-08",
-      "entry": 4828.7,
-      "stop": 4631.42,
-      "target": 5157.5,
-      "shares": 5,
-      "capital_used": 24144.0,
-      "adx": 23.9,
-      "rel_volume": 1.84,
-      "pct_from_52w_high": -6.6,
-      "score": 119.7,
-      "risk_reward": 1.67
-    }
-  ]
+  "run_date": "2026-12-11 03:08 IST",
+  "results": []
 }
